@@ -20,6 +20,15 @@ The repository currently contains no visible backend, authentication system, AI-
 
 Open `index.html` directly in a browser, or serve the repository with a local static server.
 
-## Planned But Not Yet Implemented
+## Planned Architecture / Roadmap
 
-The repository previously listed FastAPI, React, SQLAlchemy, PostgreSQL, Google ADK, Gemini, MCP, Docker, and cloud deployment features. Those implementations are not present in the current source tree.
+These technologies are not implemented in the current source tree:
+
+- React and TypeScript frontend
+- FastAPI and Python backend
+- SQLAlchemy and PostgreSQL persistence
+- JWT authentication
+- Google ADK and Gemini agent orchestration
+- MCP integrations
+- Docker and Docker Compose
+- Google Cloud Run and CI/CD deployment
